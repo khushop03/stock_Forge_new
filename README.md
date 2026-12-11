@@ -29,9 +29,9 @@ A full-stack **Point of Sale (POS), Inventory, GST Billing, and *Udhaar* (Credit
 ---
 
 ## Team
-- **Khush Dobariya** — Full Stack Developer
-- **Rajvi Lunagariya** — Backend Developer
-- **Jainil Trivedi** — Frontend / Figma Developer
+- **[Khush Dobariya](https://github.com/khushop03)** — Full Stack Developer
+- **[Rajvi Lunagariya](https://github.com/RJV-44)** — Backend Developer
+- **[Jainil Trivedi](https://github.com/jainil1207)** — Frontend / Figma Developer
 
 ---
 
