@@ -49,3 +49,17 @@ Keep frontend and backend strictly separated:
 - **One Task = One Focused Change:** Do not refactor unrelated files while implementing a feature.
 - **Verify Before Finishing:** Run lint/tests/build after every change; never claim something works without running it.
 - **Preserve Existing Docs & Comments:** Do not delete existing comments or documentation unless they are outdated by your change.
+
+---
+
+## 6. Proposed Branching & Formatting Workflow *(Pending Team Review)*
+> **Status:** Draft — not confirmed yet; needs review and approval from **Rajvi Lunagariya** and **Jainil Trivedi**.
+
+- **Branches:**
+  - `master` — Always stable, production-ready code (no direct pushes).
+  - `dev` — Shared integration branch for testing completed features.
+  - `feat/<name>` / `fix/<name>` — Feature and bug-fix branches created from `dev`, merged back via Pull Request.
+- **Code Formatting & Checks:**
+  - **Prettier + ESLint** for consistent formatting and lint checks across `frontend/` and `backend/`.
+  - **Husky + `lint-staged`** to auto-format staged files on `git commit`.
+  - **GitHub Actions** to run lint and build checks on every Pull Request.
